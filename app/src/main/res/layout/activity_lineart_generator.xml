@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FAFAFA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Tạo lineart thử nghiệm"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#6200EE"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <ImageView
+        android:id="@+id/imgOriginal"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginBottom="8dp"
+        android:background="#DDD"
+        android:scaleType="centerCrop" />
+
+    <ImageView
+        android:id="@+id/imgLineart"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:background="#EEE"
+        android:scaleType="centerCrop" />
+
+    <Button
+        android:id="@+id/btnSelectImage"
+        android:text="Chọn ảnh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#03A9F4"
+        android:textColor="#FFF" />
+
+    <Button
+        android:id="@+id/btnConvert"
+        android:text="Tạo lineart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#8BC34A"
+        android:textColor="#FFF" />
+
+    <Button
+        android:id="@+id/btnTryColoring"
+        android:text="Thử tô màu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#FF9800"
+        android:textColor="#FFF" />
+
+</LinearLayout>

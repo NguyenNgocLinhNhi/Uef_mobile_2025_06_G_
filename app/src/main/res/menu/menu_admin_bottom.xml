@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    menu_admin_bottom.xml
+    Đây là file menu dành cho BottomNavigationView của AdminActivity.
+    Nó chứa các tab chính: Dashboard, Quản lý Users, và Nhật ký (Logs).
+    Khi click vào từng item thì AdminActivity sẽ xử lý load Fragment tương ứng.
+-->
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Tab 1: Dashboard -->
+    <item
+        android:id="@+id/nav_admin_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+
+    <!-- Tab 2: User Management -->
+    <item
+        android:id="@+id/nav_admin_users"
+        android:icon="@drawable/ic_person"
+        android:title="Users" />
+
+    <!-- Tab 3: Logs / History -->
+    <item
+        android:id="@+id/nav_admin_logs"
+        android:icon="@drawable/ic_logs"
+        android:title="Logs" />
+
+</menu>

@@ -1,0 +1,65 @@
+<!--  💡 Giao diện Quản lý người dùng dành cho Admin  -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white">
+    <!--  🟣 Tiêu đề  -->
+
+    <TextView
+        android:id="@+id/tvTitleUserList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quản lý người dùng"
+        android:textColor="@color/purple_700"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="12dp"/>
+
+    <!--  🔍 Thanh tìm kiếm  -->
+    <LinearLayout
+        android:id="@+id/layoutSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_search_box"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <EditText
+            android:id="@+id/edtSearchUser"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Tìm theo ID hoặc Email"
+            android:background="@android:color/transparent"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:imeOptions="actionSearch"/>
+
+        <ImageButton
+            android:id="@+id/btnSearchUser"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_circle_purple"
+            android:src="@drawable/ic_search"
+            app:tint="@color/white"
+            android:contentDescription="Tìm kiếm"/>
+    </LinearLayout>
+
+    <!--  📋 Danh sách người dùng  -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerUserList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"/>
+
+</LinearLayout>

@@ -1,0 +1,75 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/bg_admin_card"
+    android:elevation="2dp">
+
+    <TextView
+        android:id="@+id/tvUserId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID: 1"
+        android:textStyle="bold"
+        android:textColor="@color/purple_700"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/tvUserName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Họ tên: Nguyễn Văn A"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvUserEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email: admin@gmail.com"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/tvUserGender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Giới tính: Nam"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/tvUserDob"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:text="Ngày sinh: --/--/----" />
+
+    <TextView
+        android:id="@+id/tvUserCreatedAt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ngày tạo: 10/10/2025"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+
+    <Button
+        android:id="@+id/btnViewUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Xem"
+        android:textSize="14sp"
+        android:layout_gravity="end"
+        android:layout_marginTop="6dp"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@color/white"
+        android:paddingHorizontal="16dp"/>
+</LinearLayout>

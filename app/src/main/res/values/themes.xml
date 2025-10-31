@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌈 Chủ đề chính của ứng dụng -->
+    <style name="Theme.Paintapp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Màu chính -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Màu phụ -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Nền và chữ -->
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="android:navigationBarColor">?attr/colorPrimary</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!-- Nút kiểu Filled (nút chính như “Đăng nhập”) -->
+    <style name="Widget.Material3.Button.Filled" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- Nút kiểu Outlined (nếu bạn cần sau này) -->
+    <style name="Widget.Material3.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:strokeColor">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

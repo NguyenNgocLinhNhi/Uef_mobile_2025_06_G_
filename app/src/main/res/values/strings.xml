@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SPELLA</string>
+
+    <string-array name="task_status_array">
+        <item>Tất cả</item>
+        <item>Chưa hoàn thành</item>
+        <item>Đã hoàn thành</item>
+    </string-array>
+
+    <string name="navigation_drawer_open">Mở menu</string>
+    <string-array name="gender_options">
+        <item>Khác</item>
+        <item>Nam</item>
+        <item>Nữ</item>
+    </string-array>
+    <string name="navigation_drawer_close">Đóng menu</string>
+</resources>

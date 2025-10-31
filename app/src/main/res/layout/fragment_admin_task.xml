@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTaskTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quản lý Nhiệm vụ"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnAddTask"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_below="@id/tvTaskTitle"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="8dp"
+        android:text="Thêm"/>
+
+    <ImageButton
+        android:id="@+id/btnFilterTask"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/tvTaskTitle"
+        android:layout_toStartOf="@id/btnAddTask"
+        android:layout_alignTop="@id/btnAddTask"
+        android:layout_marginEnd="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_menu_sort_by_size"/>
+
+    <EditText
+        android:id="@+id/edtSearchTask"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/tvTaskTitle"
+        android:layout_toStartOf="@id/btnFilterTask"
+        android:layout_alignTop="@id/btnAddTask"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/border_edittext"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:hint="Tìm theo tên nhiệm vụ..."
+        android:textSize="12sp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewTasks"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/btnAddTask"
+        android:layout_marginTop="16dp" />
+
+    <ProgressBar
+        android:id="@+id/progressBarTasks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvEmptyTasks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chưa có nhiệm vụ nào."
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+</RelativeLayout>

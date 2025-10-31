@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ✅ Nhóm chính: các tính năng của admin -->
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Trang chủ" />
+
+        <item
+            android:id="@+id/nav_users"
+            android:icon="@drawable/ic_person"
+            android:title="Quản lý người dùng" />
+
+        <item
+            android:id="@+id/nav_shapes"
+            android:icon="@drawable/ic_shape"
+            android:title="Quản lý hình dạng" />
+
+        <item
+            android:id="@+id/nav_tasks"
+            android:icon="@drawable/ic_task"
+            android:title="Quản lý nhiệm vụ" />
+
+        <item
+            android:id="@+id/nav_reports"
+            android:icon="@drawable/ic_report"
+            android:title="Báo cáo" />
+
+    </group>
+
+    <!-- ✅ Mục riêng: Đăng xuất -->
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Đăng xuất" />
+
+</menu>
